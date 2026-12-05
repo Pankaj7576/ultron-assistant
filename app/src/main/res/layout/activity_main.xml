@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#07090E"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ULTRON LIVE"
+        android:textColor="#EF4444"
+        android:textSize="28sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:gravity="center"
+        android:text="Press Start to enable background listening"
+        android:textColor="#E2E8F0"
+        android:textSize="16sp" />
+
+    <Button
+        android:id="@+id/btnStartUltron"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:backgroundTint="#DC2626"
+        android:text="Start Ultron Background"
+        android:textColor="#FFFFFF" />
+
+    <Button
+        android:id="@+id/btnStopUltron"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="#1E293B"
+        android:text="Stop Ultron"
+        android:textColor="#CBD5E1" />
+</LinearLayout>
